@@ -2,9 +2,9 @@
 <h3 align="center">Desenvolvedor Web & Mobile · crio sites, sistemas, apps e jogos do zero até a publicação</h3>
 
 <p align="center">
-  <a href="https://raysousa99.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-7CE0A3?style=for-the-badge&logo=googlechrome&logoColor=0F1115" alt="Portfólio"></a>
+  <a href="https://raysousa.com.br/"><img src="https://img.shields.io/badge/raysousa.com.br-7CE0A3?style=for-the-badge&logo=googlechrome&logoColor=0F1115" alt="Site: raysousa.com.br"></a>
   <a href="https://raysousa99.github.io/portfolio/curriculo-ray-sousa.pdf"><img src="https://img.shields.io/badge/Currículo-PDF-161A21?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo"></a>
-  <a href="mailto:raysousaml@gmail.com"><img src="https://img.shields.io/badge/E--mail-raysousaml@gmail.com-161A21?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:contato@raysousa.com.br"><img src="https://img.shields.io/badge/E--mail-contato@raysousa.com.br-161A21?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail: contato@raysousa.com.br"></a>
   <a href="https://wa.me/5519999993744"><img src="https://img.shields.io/badge/WhatsApp-(19)%2099999--3744-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
